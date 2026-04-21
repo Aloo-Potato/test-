@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="toolbar">
+        <button onclick="sort(true)">▲ Sort by Price (Low - High)</button>
+        <button onclick="sort(false)">☑ Sort by Price (High - Low)</button>
+    </div>
+    <table id="target">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Rating</th>
+                <th>Stock</th>
+                <th>Brand</th>
+                <th>Availability Status</th>
+            </tr>
+        </thead>
+        <tbody id="content"></tbody>
+    </table>
+    <script src="script.js"></script>
+</body>
+</html>
